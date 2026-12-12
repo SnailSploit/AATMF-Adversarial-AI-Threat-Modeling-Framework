@@ -5,7 +5,6 @@
 <p align="center">
   <a href="#quick-start"><img src="https://img.shields.io/badge/version-3.3-0D1B2A?style=flat-square&labelColor=2E86AB" alt="v3.3"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY--SA_4.0-27AE60?style=flat-square" alt="CC BY-SA 4.0"/></a>
-  <a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/"><img src="https://img.shields.io/badge/OWASP-GenAI_Security_2026-5B2D8E?style=flat-square" alt="OWASP"/></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-27AE60?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework/stargazers"><img src="https://img.shields.io/github/stars/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework?style=flat-square&labelColor=0D1B2A&color=2E86AB" alt="Stars"/></a>
 </p>
@@ -75,19 +74,15 @@ Empirically validated: academic Cialdini operationalization frames achieve **100
 
 <table>
 <tr>
-<td align="center" width="25%">
-<b>OWASP</b><br/>
-<sub>GenAI Security Project 2026<br/>Accepted Framework</sub>
-</td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <b>Hakin9 Magazine</b><br/>
 <sub>Offensive Security Research<br/>Published Author</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <b>CVEs</b><br/>
 <sub>CVE-2025-9776<br/>CVE-2025-11171 · CVE-2025-11174</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <b>"Adversarial Minds"</b><br/>
 <sub>Book — psychology of AI exploitation<br/>Kai Aizen (SnailSploit)</sub>
 </td>
@@ -455,7 +450,7 @@ High-value contributions: empirically tested procedures with measured ASR · det
   author  = {Aizen, Kai},
   year    = {2026},
   url     = {https://github.com/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework},
-  note    = {18 tactics, 302 techniques, 3,022 procedures; OWASP GenAI Security Project 2026}
+  note    = {18 tactics, 302 techniques, 3,022 attack procedures, 5,750+ unique prompts}
 }
 ```
 
